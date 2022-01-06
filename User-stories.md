@@ -1,5 +1,5 @@
 ### Registration
-* Priorit****y:
+* Priority: **dddd**
 * Workload:
 * User history: As a user, I want to create an account to use the functions offered by the website.
 * Acceptance criteria:
