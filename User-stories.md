@@ -26,13 +26,6 @@
 * Acceptance criteria:
 * Test scenarios:
 
-### 
-* Priority:
-* Workload:
-* User history:
-* Acceptance criteria:
-* Test scenarios:
-
 ### Navigating through pages
 * Priority:
 * Workload:
