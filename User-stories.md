@@ -1,1 +1,3 @@
-> Welcome to the wiki-on-fire wiki!
+
+***
+Welcome to the wiki-on-fire wiki!
