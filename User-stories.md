@@ -2,7 +2,9 @@
 * Priority: 
 * Workload:
 * User history: **As a user, I want to create an account to use the functions offered by the website.**
-* Acceptance criteria:
+* Acceptance criteria: 
+  1. Functional criteria:
+  2. Non-functional criteria:
 * Test scenarios:
 
 ### Logging in
