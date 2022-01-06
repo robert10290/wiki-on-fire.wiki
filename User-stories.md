@@ -26,28 +26,28 @@
 * Acceptance criteria:
 * Test scenarios:
 
-###
+### 
 * Priority:
 * Workload:
 * User history:
 * Acceptance criteria:
 * Test scenarios:
 
-###
+### Navigating through pages
 * Priority:
 * Workload:
 * User history:
 * Acceptance criteria:
 * Test scenarios:
 
-###
+### Editing data
 * Priority:
 * Workload:
 * User history:
 * Acceptance criteria:
 * Test scenarios:
 
-###
+### Data input
 * Priority:
 * Workload:
 * User history:
