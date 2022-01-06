@@ -1,2 +1,2 @@
 1. Name: Registration
-*  erd
+\t*  erd
