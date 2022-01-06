@@ -1,5 +1,4 @@
 ### Registration
-* Name: Registration
 * Priority:
 * Workload:
 * User history:
